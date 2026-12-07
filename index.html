@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio étudiant de Chris Bellard IRADUKUNDA - BTS SIO option SISR.">
+  <meta name="theme-color" content="#101b33">
+  <title>Chris Bellard IRADUKUNDA | Portfolio BTS SIO SISR</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+  <header class="site-header">
+    <a class="brand" href="#accueil" aria-label="Retour à l'accueil">
+      <span class="brand-mark">CB</span>
+      <span class="brand-name">Chris Bellard <strong>IRADUKUNDA</strong></span>
+    </a>
+
+    <nav class="navigation" aria-label="Navigation principale">
+      <button class="lien-menu actif" type="button" data-onglet="accueil" aria-controls="accueil" aria-selected="true">Accueil</button>
+      <button class="lien-menu" type="button" data-onglet="parcours" aria-controls="parcours" aria-selected="false">Parcours</button>
+      <button class="lien-menu" type="button" data-onglet="experiences" aria-controls="experiences" aria-selected="false">Stages</button>
+      <button class="lien-menu" type="button" data-onglet="e5" aria-controls="e5" aria-selected="false">E5</button>
+      <button class="lien-menu" type="button" data-onglet="e6" aria-controls="e6" aria-selected="false">E6</button>
+      <button class="lien-menu" type="button" data-onglet="veille" aria-controls="veille" aria-selected="false">Veille</button>
+      <button class="lien-menu" type="button" data-onglet="contact" aria-controls="contact" aria-selected="false">Contact</button>
+    </nav>
+  </header>
+
+  <main id="contenu">
+    <!-- ACCUEIL -->
+    <section id="accueil" class="onglet active" aria-labelledby="titre-accueil">
+      <div class="hero">
+        <div class="hero-copy">
+          <span class="eyebrow"><span class="status-dot"></span> PORTFOLIO ÉTUDIANT</span>
+          <p class="hero-kicker">Bonjour, je suis</p>
+          <h1 id="titre-accueil">Chris Bellard<br><span>IRADUKUNDA</span></h1>
+          <p class="hero-role">Étudiant en BTS SIO — option SISR</p>
+          <p class="hero-description">
+            Bienvenue sur mon portfolio. Vous y trouverez mon parcours, mes compétences,
+            mes expériences et les projets réalisés au cours de ma formation en informatique.
+          </p>
+          <div class="hero-actions">
+            <button class="button button-primary" type="button" data-ouvrir="parcours">Découvrir mon parcours <span aria-hidden="true">↗</span></button>
+            <button class="button button-secondary" type="button" data-ouvrir="contact">Me contacter</button>
+          </div>
+          <div class="hero-tags" aria-label="Domaines d'intérêt">
+            <span>Réseaux</span><span>Systèmes</span><span>Cybersécurité</span><span>Support informatique</span>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="photo-frame">
+            <img src="doc/IMG_2531.jpg" alt="Photo de profil de Chris Bellard IRADUKUNDA"
+                 onerror="this.style.display='none'; this.nextElementSibling.hidden=false;">
+            </div>
+          </div>
+          <div class="floating-note">
+            <span class="note-icon">⌘</span>
+            <span><strong>BTS SIO</strong><small>Services informatiques aux organisations</small></span>
+          </div>
+          <div class="visual-orbit orbit-one"></div>
+          <div class="visual-orbit orbit-two"></div>
+        </div>
+      </div>
+
+      <div class="section-heading">
+        <span class="eyebrow">À PROPOS</span>
+        <h2>Mon objectif</h2>
+      </div>
+      <div class="about-grid">
+        <article class="info-card">
+          <span class="card-symbol">◎</span>
+          <h3>Mon profil</h3>
+          <p>Étudiant en BTS SIO, option SISR, je m'intéresse à l'administration des systèmes, aux réseaux informatiques et à la sécurité des infrastructures.</p>
+        </article>
+        <article class="info-card">
+          <span class="card-symbol">⌁</span>
+          <h3>Mon objectif professionnel</h3>
+          <p>Développer mes compétences techniques, gagner en expérience et construire mon projet professionnel dans le domaine des systèmes et des réseaux.</p>
+        </article>
+        <article class="info-card">
+          <span class="card-symbol">▣</span>
+          <h3>Ce portfolio</h3>
+          <p>Ce site présente mes apprentissages, mes réalisations et les compétences acquises pendant mon cursus.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- PARCOURS -->
+    <section id="parcours" class="onglet" aria-labelledby="titre-parcours" hidden>
+      <div class="page-intro"><span class="eyebrow">FORMATION & APPRENTISSAGES</span><h1 id="titre-parcours">Mon parcours</h1><p>Les étapes de mon parcours scolaire et les certifications obtenues.</p></div>
+      <div class="timeline">
+        <article class="timeline-item"><span class="timeline-point"></span><div class="timeline-content"><span class="timeline-date">DOCUMENT</span><h2>MON CV</h2><p class="placeholder-note"> <a class="button button-primary" href="doc/CV CHRIS.pdf" target="_blank" rel="noopener">Ouvrir mon CV ↗</a></p></div></article>
+        <article class="timeline-item"><span class="timeline-point"></span><div class="timeline-content"><span class="timeline-date">EN COURS</span><h2>BTS Services Informatiques aux Organisations</h2><p><strong>Option SISR</strong> — Solutions d'infrastructure, systèmes et réseaux.</p><p class="placeholder-note">À compléter : nom de l'établissement et dates de formation.</p></div></article>
+        <article class="timeline-item"><span class="timeline-point"></span><div class="timeline-content"><span class="timeline-date">FORMATION PRÉCÉDENTE</span><h2>Baccalauréat</h2><p class="placeholder-note">À compléter : série, spécialités, établissement et année d'obtention.</p></div></article>
+        <article class="timeline-item"><span class="timeline-point"></span><div class="timeline-content"><span class="timeline-date">CERTIFICATIONS</span><h2>Certifications et formations complémentaires</h2><p>À compléter selon les certifications réellement obtenues : PIX, MOOC SecNumacadémie ou autres.</p></div></article>
+      </div>
+    </section>
+
+    <!-- STAGES -->
+    <section id="experiences" class="onglet" aria-labelledby="titre-experiences" hidden>
+      <div class="page-intro"><span class="eyebrow">EXPÉRIENCES PROFESSIONNELLES</span><h1 id="titre-experiences">Stages & expériences</h1><p>Mes périodes en entreprise, missions et compétences mobilisées.</p></div>
+      <article class="content-card">
+        <div class="card-topline"><span class="pill">EXPÉRIENCE À COMPLÉTER</span><span class="card-symbol">▤</span></div>
+        <h2>Entreprise — période du stage</h2>
+        <div class="detail-grid">
+          <div><h3>Missions</h3><p>Décrivez les tâches réellement effectuées pendant votre stage.</p></div>
+          <div><h3>Outils utilisés</h3><p>Indiquez les logiciels, systèmes, matériels et technologies utilisés.</p></div>
+          <div><h3>Compétences mobilisées</h3><p>Présentez les compétences techniques et relationnelles mises en pratique.</p></div>
+        </div>
+      </article>
+      <p class="help-text">Si vous n'avez pas encore effectué de stage, vous pouvez présenter ici votre recherche de stage et les domaines qui vous intéressent.</p>
+    </section>
+
+    <!-- E5 -->
+    <section id="e5" class="onglet" aria-labelledby="titre-e5" hidden>
+      <div class="page-intro"><span class="eyebrow">ÉPREUVE E5</span><h1 id="titre-e5">Support & mise à disposition de services informatiques</h1><p>Tableau de suivi des compétences et des preuves associées. Remplacez les exemples par vos réalisations réelles.</p></div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Compétence</th><th>Réalisations / preuves</th></tr></thead>
+          <tbody>
+            <tr><td>Gérer le patrimoine informatique</td><td>À compléter : inventaire, documentation, gestion du parc…</td></tr>
+            <tr><td>Répondre aux incidents et aux demandes d'assistance et d'évolution</td><td>À compléter : diagnostic, ticket, résolution d'incident…</td></tr>
+            <tr><td>Développer la présence en ligne de l'organisation</td><td>À compléter : site web, mise à jour de contenu…</td></tr>
+            <tr><td>Travailler en mode projet</td><td>À compléter : planification, répartition des tâches, suivi…</td></tr>
+            <tr><td>Mettre à disposition des utilisateurs un service informatique</td><td>À compléter : installation, configuration, tests, documentation…</td></tr>
+            <tr><td>Organiser son développement professionnel</td><td>Portfolio, veille technologique, formations et certifications.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <article class="content-card">
+        <span class="pill">FICHE DE RÉALISATION</span>
+        <h2>Réalisation 1 — titre du projet</h2>
+        <div class="detail-grid">
+          <div><h3>Contexte</h3><p>Présentez la situation ou le besoin de départ.</p></div>
+          <div><h3>Objectif</h3><p>Expliquez ce que vous deviez mettre en place ou résoudre.</p></div>
+          <div><h3>Outils & technologies</h3><p>Listez les outils, logiciels et matériels utilisés.</p></div>
+          <div><h3>Étapes réalisées</h3><p>Décrivez votre démarche, dans l'ordre.</p></div>
+          <div><h3>Résultat & preuves</h3><p>Ajoutez des captures d'écran, documents ou liens vérifiables.</p></div>
+          <div><h3>Compétences mobilisées</h3><p>Reliez votre travail aux compétences du référentiel.</p></div>
+        </div>
+      </article>
+    </section>
+
+    <!-- E6 -->
+    <section id="e6" class="onglet" aria-labelledby="titre-e6" hidden>
+      <div class="page-intro"><span class="eyebrow">ÉPREUVE E6</span><h1 id="titre-e6">Administration des systèmes & réseaux</h1><p>Présentation de mes réalisations professionnelles en option SISR.</p></div>
+      <div class="feature-banner"><span class="feature-icon">⌘</span><div><h2>Option SISR</h2><p>Solutions d'infrastructure, systèmes et réseaux : administration, sécurisation et évolution des infrastructures informatiques.</p></div></div>
+      <article class="content-card">
+        <span class="pill">RÉALISATION PROFESSIONNELLE 1</span>
+        <h2>Titre de la réalisation</h2>
+        <p><strong>Objectif :</strong> à compléter.</p><p><strong>Environnement technique :</strong> à compléter (serveurs, systèmes, équipements réseau, logiciels…).</p><p><strong>Travail réalisé :</strong> détaillez les configurations, tests et procédures effectués.</p><p><strong>Résultat :</strong> ajoutez les résultats et les preuves de fonctionnement.</p>
+      </article>
+    </section>
+
+    <!-- VEILLE -->
+    <section id="veille" class="onglet" aria-labelledby="titre-veille" hidden>
+      <div class="page-intro"><span class="eyebrow">INFORMATION & CYBERSÉCURITÉ</span><h1 id="titre-veille">Veille technologique</h1><p>Suivi des actualités et évolutions liées aux systèmes, aux réseaux et à la cybersécurité.</p></div>
+      <div class="feature-banner"><span class="feature-icon">⌕</span><div><h2>Mon sujet de veille</h2><p>À compléter : par exemple, la cybersécurité des infrastructures et les nouvelles menaces informatiques.</p><p class="small-muted">Outils possibles : Google Alerts, flux RSS et sites spécialisés. Indiquez uniquement ceux que vous utilisez réellement.</p></div></div>
+      <label class="search-label" for="recherche-veille">Rechercher dans mes articles</label>
+      <input id="recherche-veille" class="search-input" type="search" placeholder="Mot-clé, source ou sujet…">
+      <div id="liste-veille" class="articles-grid" aria-live="polite"></div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="onglet" aria-labelledby="titre-contact" hidden>
+      <div class="page-intro"><span class="eyebrow">ÉCHANGEONS</span><h1 id="titre-contact">Me contacter</h1><p>Pour toute question concernant mon parcours ou mes réalisations, vous pouvez me joindre via les coordonnées ci-dessous.</p></div>
+      <div class="contact-grid">
+        <a class="contact-card" href="mailto:irchris28@gmail.com"><span class="contact-icon">@</span><span><small>EMAIL</small><strong>irchris28@gmail.com</strong></span><span class="contact-arrow">↗</span></a>
+        <a class="contact-card" href="https://www.linkedin.com/in/chrisbellard28/" target="_blank" rel="noopener"><span class="contact-icon">in</span><span><small>LINKEDIN</small><strong>chrisbellard28</strong></span><span class="contact-arrow">↗</span></a>
+        <a class="contact-card" href="https://github.com/" target="_blank" rel="noopener"><span class="contact-icon">⌘</span><span><small>GITHUB</small><strong>Mon espace GitHub</strong></span><span class="contact-arrow">↗</span></a>
+      </div>
+    
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="annee"></span> Chris Bellard IRADUKUNDA</p>
+    <p>Portfolio — BTS SIO option SISR</p>
+    <a href="#accueil" data-ouvrir="accueil">Retour en haut ↑</a>
+  </footer>
+</body>
+</html>
